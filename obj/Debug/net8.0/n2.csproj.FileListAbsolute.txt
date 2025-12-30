@@ -1,0 +1,14 @@
+A:\Programs\Microsoft Visual Studio\Projects\n2\bin\Debug\net8.0\n2.exe
+A:\Programs\Microsoft Visual Studio\Projects\n2\bin\Debug\net8.0\n2.deps.json
+A:\Programs\Microsoft Visual Studio\Projects\n2\bin\Debug\net8.0\n2.runtimeconfig.json
+A:\Programs\Microsoft Visual Studio\Projects\n2\bin\Debug\net8.0\n2.dll
+A:\Programs\Microsoft Visual Studio\Projects\n2\bin\Debug\net8.0\n2.pdb
+A:\Programs\Microsoft Visual Studio\Projects\n2\obj\Debug\net8.0\n2.GeneratedMSBuildEditorConfig.editorconfig
+A:\Programs\Microsoft Visual Studio\Projects\n2\obj\Debug\net8.0\n2.AssemblyInfoInputs.cache
+A:\Programs\Microsoft Visual Studio\Projects\n2\obj\Debug\net8.0\n2.AssemblyInfo.cs
+A:\Programs\Microsoft Visual Studio\Projects\n2\obj\Debug\net8.0\n2.csproj.CoreCompileInputs.cache
+A:\Programs\Microsoft Visual Studio\Projects\n2\obj\Debug\net8.0\n2.dll
+A:\Programs\Microsoft Visual Studio\Projects\n2\obj\Debug\net8.0\refint\n2.dll
+A:\Programs\Microsoft Visual Studio\Projects\n2\obj\Debug\net8.0\n2.pdb
+A:\Programs\Microsoft Visual Studio\Projects\n2\obj\Debug\net8.0\n2.genruntimeconfig.cache
+A:\Programs\Microsoft Visual Studio\Projects\n2\obj\Debug\net8.0\ref\n2.dll
